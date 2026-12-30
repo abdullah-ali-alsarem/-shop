@@ -1,0 +1,162 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>سوق المملكة — محلات ووظائف</title>
+<meta name="claude:search" content="دليل تجاري عربي يضم محلات نموذجية في أحد عشر قسماً. يفتح كل محل كتطبيق مصغر للطلب عبر واتساب والتقديم على الوظائف ونشرها، مع رسم إنفوجرافيك للقطاعات.">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef3f1;--card:#fff;--ink:#12261f;--mute:#5b6f67;--brand:#0c5c43;--on:#fff;--gold:#e0a82e;--line:#d5e0db;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0c1713;--card:#15241e;--ink:#e8f2ee;--mute:#9bb0a7;--brand:#43b88c;--on:#06140e;--line:#284038}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c1713;--card:#15241e;--ink:#e8f2ee;--mute:#9bb0a7;--brand:#43b88c;--on:#06140e;--line:#284038}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 Alexandria,Tahoma,sans-serif}
+main,.wrap{max-width:900px;margin:auto;padding:16px}h1{font-size:2rem;line-height:1.35;margin:8px 0}h2{font-size:1.15rem;margin:24px 0 8px}p{margin:4px 0}small{color:var(--mute)}
+button,input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+button{cursor:pointer}.go,button[aria-pressed=true]{background:var(--brand);color:var(--on);border-color:var(--brand)}
+input,select,textarea{width:100%;margin:4px 0}
+.tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:16px 8px;border-radius:14px}.tile span{font-size:2rem}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bar{display:grid;grid-template-columns:120px 1fr 28px;gap:8px;align-items:center;width:100%;border:0;background:none;padding:3px 0;text-align:start}
+.bar i{display:block;height:14px;border-radius:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.shop{padding:0;overflow:hidden;text-align:start;border-radius:14px}.shop img,.shop svg{display:block;width:100%;aspect-ratio:8/5;object-fit:cover}.shop div{padding:8px 10px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;justify-content:space-between}
+#gate{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:6;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+#app{position:fixed;inset:0;background:var(--bg);overflow:auto;padding:env(safe-area-inset-top,0) 0 calc(80px + env(safe-area-inset-bottom,0px));z-index:5}[hidden]{display:none!important}
+#app svg,#app .cover{width:100%;max-height:220px;object-fit:cover;border-radius:14px}
+nav{position:fixed;bottom:0;inset-inline:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px))}nav button{flex:1;margin:0 3px}
+.note{border-inline-start:4px solid var(--gold);padding-inline-start:10px;color:var(--mute)}a.go{display:inline-block;padding:9px 14px;border-radius:10px;text-decoration:none}
+header{background:#0c5c43;color:#fff;border-radius:22px;padding:18px;border-bottom:8px solid var(--gold)}header h1{font-size:2.3rem;margin:0}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px;text-align:center}#stats div{background:#fff;color:#0c5c43;border-radius:14px;padding:8px 2px;line-height:1.3}#stats b{display:block;font-size:1.5rem;font-weight:800}
+.tile span{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--c,var(--gold)) 22%,transparent);border:3px solid var(--c,var(--gold))}.tile.go span{background:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);padding:0;list-style:none;counter-reset:n;text-align:center;font-size:.8rem}.steps li{counter-increment:n;position:relative}
+.steps li:before{content:counter(n);display:grid;place-items:center;width:40px;height:40px;margin:0 auto 6px;border-radius:50%;background:var(--brand);color:var(--on);font-weight:800;position:relative;z-index:1}
+.steps li+li:after{content:"";position:absolute;top:18px;inset-inline-start:-50%;width:100%;height:4px;background:var(--gold)}
+.meter{display:grid;grid-template-columns:105px 1fr 70px;gap:8px;align-items:center;margin:6px 0;font-size:.85rem}.meter i{display:block;height:16px;border-radius:8px;background:var(--brand)}
+</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0c5c43"><link rel="apple-touch-icon" href="icon-192.png"></head><body>
+<main>
+<p><button data-switch>تبديل الحساب</button></p>
+<header><h1>سوق المملكة</h1><p>تسوّق واطلب وقدّم على وظيفة في مدينتك</p><div id="stats"></div></header>
+<h2>اختر مدينتك</h2><div class="row" id="cities"></div>
+<section id="home"><input id="all" type="search" placeholder="ابحث في كل المحلات" aria-label="بحث في كل المحلات"><div class="grid" id="found"></div><h2>الأقسام</h2><div class="grid" id="cats"></div>
+<h2>خطوات الطلب</h2><ol class="steps"><li>اختر القسم</li><li>افتح المتجر</li><li>أضف طلبك</li><li>أرسله بالواتساب</li></ol><h2>توزيع المتاجر على المدن</h2><div class="item" id="chart"></div><h2>الوظائف والتجار</h2><div class="grid"><button class="tile go" data-go="jobs"><span>💼</span><b>الوظائف والتوظيف</b></button><button class="tile" data-go="add"><span>🏪</span><b>أضف محلك</b></button><button class="tile" data-go="fav"><span>⭐</span><b>المفضلة</b></button></div></section>
+<section id="page" hidden><p><button data-go="">رجوع للأقسام</button></p><h2 id="count"></h2><input id="q" type="search" placeholder="ابحث باسم المحل" aria-label="بحث"><div class="grid" id="list"></div></section>
+<section id="jobs" hidden><p><button data-go="">رجوع للأقسام</button></p><h2>وظائف شاغرة</h2><div id="joblist"></div>
+</section>
+<section id="new" hidden><p><button data-go="">رجوع للأقسام</button></p><h2>أضف محلك</h2>
+<form id="add" class="item"><p>أضف محلك وجرّبه (يُحفظ على جهازك فقط)</p>
+<input name="n" required placeholder="اسم المحل" aria-label="اسم المحل"><select name="s" aria-label="القطاع"></select>
+<select name="c" aria-label="المدينة"></select><input name="w" inputmode="numeric" pattern="9665[0-9]{8}" placeholder="واتساب: 9665XXXXXXXX" aria-label="واتساب">
+<input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4,8}" required placeholder="رمز الدخول (4 إلى 8 أرقام)" aria-label="رمز الدخول"><input name="p" required placeholder="أهم منتج أو خدمة" aria-label="المنتج"><input name="r" type="number" min="1" required placeholder="السعر بالريال" aria-label="السعر">
+<label>صورة المشروع<input name="f" type="file" accept="image/*"></label><button class="go">أضف المحل</button></form></section>
+</main>
+<div id="gate" hidden><div class="wrap"><header><h1>سوق المملكة</h1><p>كيف تريد الدخول؟</p></header>
+<p><button class="go" data-guest style="width:100%">دخول كزبون</button></p>
+<form id="login" class="item"><h2>دخول التاجر</h2><select name="shop" aria-label="المحل"></select><input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4,8}" required placeholder="رمز الدخول (4 إلى 8 أرقام)" aria-label="رمز الدخول"><small>أول دخول للمحل على هذا الجهاز؟ الرمز الذي تكتبه يصبح رمزك.</small><p id="err" role="alert"></p><button class="go">دخول كتاجر</button> <button type="button" data-newshop>محل جديد</button></form></div></div>
+<div id="app" hidden></div>
+<script>
+const S=[
+['مطاعم ومقاهي','🍽️','#c2562f',['مذاق نجد','قهوة الديوان','مشويات الساحل','فطائر الحارة','حلى الورد','مندي الضيافة'],[['وجبة عائلية',120],['قهوة سعودية (دلة)',35],['صينية حلى',80]],'طاهٍ'],
+['تمور وأغذية','🌴','#8a5a22',['تمور الواحة','عسل الجبل','محمصة الركن','بهارات القافلة','مزارع الندى','مخبز السنابل'],[['تمر خلاص 2 كجم',95],['عسل سدر 1 كجم',220],['قهوة محمصة',65]],'بائع'],
+['أزياء','👗','#7b3f8c',['خياط الأناقة','عبايات لمار','بشوت الأصالة','أحذية المدينة','أطفالنا','أقمشة الحرير'],[['ثوب تفصيل',180],['عباية',250],['حذاء جلدي',190]],'خياط'],
+['عطور وتجميل','🌸','#b83b6a',['دار العود','عطور الطائف','بخور المجلس','عناية صفاء','صالون الوقار','ورد وزيوت'],[['دهن عود',240],['عطر 100 مل',160],['مجموعة عناية',145]],'مستشار مبيعات'],
+['إلكترونيات','📱','#2563a8',['تقنية الأفق','جوالات البرق','حاسبات الرواد','كاميرات الرصد','بيت الذكي','صيانة سريعة'],[['سماعة لاسلكية',320],['شاحن سريع',75],['صيانة جوال',150]],'فني صيانة'],
+['منزل وأثاث','🛋️','#4d7a3a',['أثاث المجلس','سجاد الشرق','إنارة سهيل','أواني الدار','ستائر نسيم','مشتل الروضة'],[['جلسة عربية',2400],['سجادة',450],['طقم ضيافة',210]],'مصمم داخلي'],
+['سيارات','🚗','#48606e',['ورشة الثقة','قطع الطريق','مغسلة لمعان','إطارات السفر','زيوت المحرك','زينة المركبة'],[['فحص شامل',200],['غسيل كامل',60],['تغيير زيت',130]],'ميكانيكي'],
+['خدمات رقمية','💻','#0f7f86',['وكالة مدى','متاجر برمجة','استوديو لقطة','محاسبك','ترجمة بيان','طباعة إتقان'],[['متجر إلكتروني',1500],['إدارة حسابات شهرياً',900],['تصميم هوية',700]],'مسوق إلكتروني'],
+['مقاولات','🏗️','#a06a00',['بناء الركيزة','عوازل الأمان','دهانات الطيف','سباكة المتقن','كهرباء النور','شحن ونقل وصل'],[['معاينة موقع',150],['دهان غرفة',400],['عزل سطح (10م)',350]],'مشرف موقع'],
+['صحة وصيدليات','💊','#1d8a5b',['صيدلية الشفاء','بصريات الرؤية','عيادة البسمة','مستلزمات العافية','مختبر الدقة','مركز الحركة'],[['فحص نظر',80],['جهاز ضغط',190],['جلسة علاج طبيعي',150]],'صيدلي'],
+['تعليم وتدريب','📚','#5752a8',['معهد اللغات','مركز التفوق','أكاديمية المهارات','مكتبة المعرفة','روضة البراعم','تدريب القيادة'],[['دورة لغة',600],['حصة خصوصية',100],['حقيبة قرطاسية',85]],'معلم']];
+const more=['النخيل|الميناء|السوق الكبير|الربوة|الصفوة|الأندلس','البركة|الوادي|الريان|المزرعة|الطيبات|الخير','الهيبة|رونق|الديباج|الخطوة|براعم|المنسوجات','الشذا|المسك|العنبر|النضارة|اللمسة|الياسمين','الشبكة|المستقبل|الرقمية|العدسة|المنزل الحديث|الفني','الديوانية|القصر|الضياء|المطبخ|الأقمشة|الحديقة','الأمان|المحرك|البريق|المسافر|الميدان|الفخامة','الانطلاقة|الكود|الإبداع|الأرقام|اللغات|الحبر','الإعمار|الحماية|الألوان|الأنابيب|الطاقة|السرعة','الدواء|النظر|الابتسامة|الصحة|التحاليل|اللياقة','الحوار|النجاح|الإتقان|القلم|الطفولة|الطريق'];
+S.forEach((x,i)=>x[3].push(...more[i].split('|').map((n,j)=>x[3][j].split(' ')[0]+' '+n)));
+const C=['الرياض','جدة','مكة','المدينة المنورة','الدمام','أبها'];
+const $=s=>document.querySelector(s),esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const load=(k,d)=>{try{return JSON.parse(localStorage[k])||d}catch(e){return d}},save=(k,v)=>{try{localStorage[k]=JSON.stringify(v);return true}catch(e){return false}};
+let mine=load('shops',[]),jobs=load('jobs',{}),log=load('log',[]),sector=-1,cur,tab,cart={},city=load('city',''),fav=load('fav',[]);
+let shops=[];S.forEach((s,i)=>s[3].forEach((n,j)=>shops.push({id:j<6?i*6+j:1000+i*6+j,n,s:i,c:C[j%6],items:s[4],demo:1})));shops.push(...mine);
+const art=x=>{if(x.img)return`<img class="cover" src="${x.img}" alt="${esc(x.n)}">`;const[,e,c]=S[x.s],k=x.id%3;
+return`<svg viewBox="0 0 160 100" role="img" aria-label="رسم توضيحي"><rect width="160" height="100" fill="${c}" opacity=".18"/><rect x="${20+k*4}" y="${24-k*4}" width="${120-k*8}" height="${72+k*4}" fill="${c}"/><path d="M14 36h132l-8 17H22z" fill="#e0a82e"/><path d="M42 36h18l-2 17H42zM90 36h18l2 17H92z" fill="#fff"/><rect x="32" y="60" width="56" height="30" fill="#fff"/><rect x="100" y="60" width="28" height="36" fill="#12261f"/><text x="60" y="83" font-size="22" text-anchor="middle">${e}</text></svg>`};
+const inCity=x=>!city||x.c==city;
+const tag=x=>x.demo?' <small>(نموذج)</small>':'';
+const cards=f=>f.map(x=>`<button class="shop" data-open="${x.id}">${art(x)}<div><b>${esc(x.n)}</b><br><small>${esc(x.c)}</small>${tag(x)}</div></button>`).join('');
+function find(){const q=$('#all').value.trim();$('#found').innerHTML=q?cards(shops.filter(x=>inCity(x)&&(x.n+S[x.s][0]+x.items.join()).includes(q)))||'<p>لا توجد نتائج.</p>':''}
+const meters=a=>{const m=Math.max(1,...a.map(x=>x[1]));return a.map(([n,v,c])=>`<div class="meter"><span>${n}</span><span><i style="width:${v/m*100}%;${c?'background:'+c:''}"></i></span><b>${v.toLocaleString('en',{maximumFractionDigits:2})}</b></div>`).join('')};
+function render(){
+const here=shops.filter(inCity);
+$('#stats').innerHTML=[[here.length,'متجر'],[S.length,'قسم'],[city?1:C.length,'مدينة'],[here.reduce((a,x)=>a+1+(jobs[x.id]||[]).length,0),'وظيفة']].map(([v,n])=>`<div><b>${v}</b>${n}</div>`).join('');
+$('#chart').innerHTML=meters(C.map(c=>[c,shops.filter(x=>x.c==c).length]))+'<small>تشمل الأرقام المتاجر والوظائف النموذجية.</small>';
+$('#cities').innerHTML=['',...C].map(c=>`<button data-city="${c}" aria-pressed="${city==c}">${c||'كل المدن'}</button>`).join('');
+$('#cats').innerHTML=S.map((x,i)=>`<button class="tile" data-go="cat-${i}" style="--c:${x[2]}"><span>${x[1]}</span><b>${x[0]}</b><small>${shops.filter(y=>y.s==i&&inCity(y)).length} محل</small></button>`).join('');
+find();if(sector!=-1){const q=$('#q').value.trim(),f=shops.filter(x=>(sector<0?fav.includes(x.id):x.s==sector)&&inCity(x)&&x.n.includes(q));
+$('#count').textContent=`${sector<0?'المفضلة':S[sector][0]}، ${city||'كل المدن'} (${f.length})`;
+$('#list').innerHTML=cards(f)||'<p>لا توجد محلات هنا بعد.</p>'}
+const open=shops.filter(inCity);
+$('#joblist').innerHTML=open.flatMap(x=>[S[x.s][5],...(jobs[x.id]||[])].map(j=>`<div class="item row"><span><b>${esc(j)}</b><br><small>${esc(x.n)}، ${esc(x.c)}</small>${tag(x)}</span><button class="go" data-job="${x.id}">قدّم</button></div>`)).join('')||'<p>لا توجد وظائف في هذه المدينة.</p>';
+}
+const field=(n,p,t='text')=>`<input name="${n}" type="${t}" required placeholder="${p}" aria-label="${p}">`;
+function wa(text){return`<p>${esc(text).replace(/\n/g,'<br>')}</p><a class="go" target="_blank" rel="noopener" href="https://wa.me/${cur.w||''}?text=${encodeURIComponent(text)}">إرسال عبر واتساب</a>`}
+const K={sale:'مبيعات',income:'إيرادات أخرى',buy:'مشتريات',exp:'مصروفات'};
+let acc=load('acc',{}),month='',del=0;
+const rows=()=>(acc[cur.id]||[]).filter(r=>r.d.startsWith(month)).sort((a,b)=>b.d.localeCompare(a.d));
+const money=n=>`<bdi>${(Math.round(n*100)/100).toLocaleString('en')}</bdi> ر.س`;
+function accounts(){const R=rows(),t={sale:0,income:0,buy:0,exp:0};let out=0,inn=0,cash=0,due=0,owe=0;
+R.forEach(r=>{const v=r.vat?r.a*15/115:0,plus=r.k=='sale'||r.k=='income';t[r.k]+=r.a-v;plus?out+=v:inn+=v;
+if(!r.later)cash+=plus?r.a:-r.a;else plus?due+=r.a:owe+=r.a});
+const net=t.sale+t.income-t.buy-t.exp,line=(n,v)=>`<div class="row" style="justify-content:space-between"><span>${n}</span><b>${money(v)}</b></div>`;
+const months=[...new Set((acc[cur.id]||[]).map(r=>r.d.slice(0,7)))].sort().reverse();
+return`<h2>محاسبة المتجر</h2><p class="note">السجلات تُحفظ على هذا الجهاز فقط. انسخها دورياً كنسخة احتياطية.</p>
+<select id="month" aria-label="الفترة"><option value="">كل الفترات</option>${months.map(m=>`<option ${m==month?'selected':''}>${m}</option>`).join('')}</select>
+<div class="item" style="border:2px solid ${net<0?'#c0392b':'var(--brand)'}">${line(net<0?'صافي الخسارة':'صافي الربح',Math.abs(net))}<small>دون ضريبة القيمة المضافة، ودون احتساب المخزون</small></div>
+<div class="item">${meters(Object.keys(K).map((k,i)=>[K[k],Math.round(t[k]*100)/100,['#1d8a5b','#2563a8','#e0a82e','#c2562f'][i]]))}<small>بالريال، دون الضريبة</small></div>
+<div class="item">${line('حركة النقد',cash)}${line('لك عند العملاء (آجل)',due)}${line('عليك للموردين (آجل)',owe)}${line('ضريبة المخرجات',out)}${line('ضريبة المدخلات',inn)}${line('فرق الضريبة التقديري',out-inn)}</div>
+<h2>أضف عملية</h2><form data-f="acc" class="item"><select name="k" aria-label="النوع">${Object.entries(K).map(([k,n])=>`<option value="${k}">${n}</option>`).join('')}</select>
+<input name="a" type="number" step="0.01" min="0.01" required placeholder="المبلغ بالريال" aria-label="المبلغ"><input name="d" type="date" required value="${new Date().toLocaleDateString('en-CA')}" aria-label="التاريخ"><input name="note" placeholder="البيان" aria-label="البيان">
+<label><input type="checkbox" name="vat" style="width:auto"> المبلغ شامل الضريبة 15%</label><br><label><input type="checkbox" name="later" style="width:auto"> آجل (لم يُدفع)</label><button class="go">احفظ العملية</button></form>
+<h2>السجل (${R.length})</h2>${R.map(r=>`<div class="item row"><span><b>${K[r.k]}: ${money(r.a)}</b><br><small>${r.d} ${esc(r.note)}${r.later?' (آجل)':''}</small></span><span class="row">${r.later?`<button data-paid="${r.i}">تم السداد</button>`:''}<button data-del="${r.i}">${del==r.i?'تأكيد الحذف':'حذف'}</button></span></div>`).join('')||'<p>لا توجد عمليات بعد. أضف أول عملية.</p>'}
+<button data-csv>انسخ السجل لملف Excel</button>`}
+function view(){const s=S[cur.s];let h='';
+const mine_=owner==cur.id,tabs=mine_?[['acc','الحسابات'],['log','السجل'],['job','الوظائف']]:[['buy','الطلب'],['job','التوظيف']];if(!tabs.some(t=>t[0]==tab))tab=tabs[0][0];
+if(tab=='buy'){h=cur.items.map(([n,p],i)=>`<div class="item row"><span><b>${esc(n)}</b><br>${p} ر.س</span><span class="row"><button data-q="${i},-1" aria-label="أنقص">−</button>${cart[i]||0}<button class="go" data-q="${i},1" aria-label="أضف">+</button></span></div>`).join('');
+const sel=Object.entries(cart).filter(e=>e[1]),tot=sel.reduce((a,[i,n])=>a+cur.items[i][1]*n,0);
+h+=sel.length?`<form data-f="order" class="item"><b>الإجمالي ${tot} ر.س</b>${field('name','اسمك')}${field('addr','العنوان')}<button class="go">جهّز الطلب</button></form>`:'<small>اضغط + لإضافة ما تريد.</small>'}
+if(tab=='job'){const list=[s[5],...(jobs[cur.id]||[])];h=mine_?`<h2>أعلن وظيفة</h2><form data-f="post" class="item">${field('title','المسمى الوظيفي')}<button class="go">أضف الوظيفة</button></form>${list.map(j=>`<div class="item">${esc(j)}</div>`).join('')}`:`<h2>قدّم على وظيفة</h2><form data-f="apply" class="item"><select name="job" aria-label="الوظيفة">${list.map(j=>`<option>${esc(j)}</option>`).join('')}</select>${field('name','الاسم')}${field('tel','رقم الجوال','tel')}<textarea name="exp" placeholder="خبرتك باختصار" aria-label="الخبرة"></textarea><button class="go">جهّز طلب التوظيف</button></form>`}
+if(tab=='acc')h=accounts();
+if(tab=='log'){h=log.filter(l=>l.id==cur.id).map(l=>`<div class="item">${esc(l.t).replace(/\n/g,'<br>')}</div>`).join('')||'<p>لا توجد طلبات محفوظة على هذا الجهاز. طلبات الزبائن تصلك على الواتساب.</p>'}
+$('#app').innerHTML=`<div class="wrap"><div class="row">${mine_?'<button data-switch>تسجيل الخروج</button>':'<button data-close>رجوع</button>'}<b>${esc(cur.n)}</b>${tag(cur)}<button data-fav aria-pressed="${fav.includes(cur.id)}">⭐ المفضلة</button><small>${s[0]}، ${esc(cur.c)}</small></div><p></p>${art(cur)}<div id="out" aria-live="polite"></div>${h}</div><nav>${tabs.map(([k,n])=>`<button data-tab="${k}" aria-pressed="${tab==k}">${n}</button>`).join('')}</nav>`}
+let want,owner=null,pins=load('pins',{}),role=load('role','');
+const gate=on=>{$('#gate').hidden=!on;if(on)$('#login [name=shop]').innerHTML=[...shops].sort((a,b)=>!!a.demo-!!b.demo).map(x=>`<option value="${x.id}">${esc(x.n)}، ${esc(x.c)}</option>`).join('')};
+function route(){if(owner!=null&&location.hash!='#shop-'+owner){location.hash='shop-'+owner;return}
+const h=location.hash.slice(1),m=h.match(/^shop-(\d+)$/),k=h.match(/^cat-(\d+)$/);cur=m&&shops.find(x=>x.id==m[1]);
+$('#app').hidden=!cur;document.body.style.overflow=cur?'hidden':'';
+if(cur){tab=want||(owner==cur.id?'acc':'buy');month='';del=0;want='';cart={};view();$('#app').scrollTop=0;return}
+sector=h=='fav'?-2:k&&S[k[1]]?+k[1]:-1;$('#q').value='';
+$('#home').hidden=sector!=-1||h=='jobs'||h=='add';$('#page').hidden=sector==-1;$('#jobs').hidden=h!='jobs';$('#new').hidden=h!='add';render();scrollTo(0,0)}
+let back='';
+onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.paid){acc[cur.id].find(r=>r.i==d.paid).later=0;save('acc',acc);view()}
+if(d.del){if(del==d.del){acc[cur.id]=acc[cur.id].filter(r=>r.i!=del);save('acc',acc);del=0}else del=+d.del;view()}
+if('csv'in d){const t=['التاريخ\tالنوع\tالمبلغ\tشامل الضريبة\tآجل\tالبيان',...rows().map(r=>[r.d,K[r.k],r.a,r.vat?'نعم':'لا',r.later?'نعم':'لا',r.note.replace(/^[=+@-]/,"'$&").replace(/\s+/g,' ')].join('\t'))].join('\n');
+const o=$('#out');o.innerHTML='<textarea rows="6" readonly aria-label="السجل"></textarea><small></small>';o.firstChild.value=t;o.firstChild.select();
+const say=m=>o.lastChild.textContent=m;navigator.clipboard?.writeText(t).then(()=>say('تم النسخ. الصقه في Excel.'),()=>say('انسخ النص من المربع.'));o.scrollIntoView()}
+if('guest'in d){role='c';save('role',role);owner=null;gate(0);if(cur)view()}
+if('switch'in d){owner=null;role='';save('role',role);location.hash='';gate(1)}
+if('newshop'in d){gate(0);location.hash='add'}
+if('fav'in d){fav=fav.includes(cur.id)?fav.filter(i=>i!=cur.id):[...fav,cur.id];save('fav',fav);view()}
+if('city'in d){city=d.city;save('city',city);render()}if('go'in d)location.hash=d.go;
+if(d.open||d.job){back=location.hash;want=d.job?'job':'';location.hash='shop-'+(d.open||d.job)}if('close'in d)location.hash=back;
+if(d.tab){tab=d.tab;view()}if(d.q){const[i,n]=d.q.split(',');cart[i]=Math.max(0,(cart[i]||0)+ +n);view()}};
+onsubmit=e=>{e.preventDefault();const f=e.target,v=Object.fromEntries(new FormData(f));
+if(f.id=='login'){const id=v.shop;if(pins[id]&&pins[id]!==v.pin){$('#err').textContent='الرمز غير صحيح. حاول مرة أخرى.';return}
+pins[id]=v.pin;save('pins',pins);owner=+id;role='';save('role',role);f.reset();$('#err').textContent='';gate(0);back='';if(location.hash=='#shop-'+id)route();else location.hash='shop-'+id;return}
+if(f.id=='add')return addShop(f,v);
+if(f.id=='hire'){if(!v.shop)return;(jobs[v.shop]||=[]).push(v.title);save('jobs',jobs);f.reset();render();return}
+if(f.dataset.f=='acc'){const r={i:Date.now(),k:v.k,a:+v.a,d:v.d,note:v.note,vat:v.vat?1:0,later:v.later?1:0};(acc[cur.id]||=[]).push(r);const ok=save('acc',acc);month='';view();if(!ok)$('#out').textContent='تعذّر الحفظ على الجهاز. انسخ السجل الآن.';return}
+if(f.dataset.f=='post'){(jobs[cur.id]||=[]).push(v.title);save('jobs',jobs);view();return}
+const t=f.dataset.f=='order'?`طلب من ${cur.n}\n${Object.entries(cart).filter(x=>x[1]).map(([i,n])=>cur.items[i][0]+' × '+n).join('\n')}\nالإجمالي: ${Object.entries(cart).reduce((a,[i,n])=>a+cur.items[i][1]*n,0)} ر.س\nالاسم: ${v.name}\nالعنوان: ${v.addr}`:`طلب توظيف لدى ${cur.n}\nالوظيفة: ${v.job}\nالاسم: ${v.name}\nالجوال: ${v.tel}\nالخبرة: ${v.exp}`;
+log.unshift({id:cur.id,t});save('log',log);const o=$('#out');o.className='item';o.innerHTML=wa(t)+(cur.w?'':'<br><small>محل نموذجي بلا رقم: ستختار المستلم من واتساب.</small>');o.scrollIntoView()};
+async function addShop(f,v){let img;const file=f.f.files[0];
+if(file)try{const b=await createImageBitmap(file),c=document.createElement('canvas');c.width=480;c.height=300;const k=Math.max(480/b.width,300/b.height);c.getContext('2d').drawImage(b,(480-b.width*k)/2,(300-b.height*k)/2,b.width*k,b.height*k);img=c.toDataURL('image/jpeg',.7)}catch(e){}
+const x={id:Date.now(),n:v.n,s:+v.s,c:v.c,w:v.w,img,items:[[v.p,+v.r]]};pins[x.id]=v.pin;save('pins',pins);owner=x.id;role='';save('role',role);mine.push(x);shops.push(x);save('shops',mine);f.reset();render();location.hash='shop-'+x.id}
+$('[name=c]').innerHTML=C.map(c=>`<option>${c}</option>`).join('');
+$('[name=s]').innerHTML=S.map((s,i)=>`<option value="${i}">${s[0]}</option>`).join('');
+$('#q').oninput=render;$('#all').oninput=find;onchange=e=>{if(e.target.id=='month'){month=e.target.value;view()}};onhashchange=route;route();gate(!role);
+
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
